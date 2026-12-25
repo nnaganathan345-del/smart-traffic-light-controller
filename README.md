@@ -24,3 +24,6 @@ Wokwi
 ## Intern Details
 Name: Jeya Bharathi
 Intern ID: [CIS1325]
+## Wokwi Simulation
+[Click here to view the simulation]
+(https://share.google/T5IEHQtAkH5JP51ja) 
